@@ -1,0 +1,127 @@
+================================================================================
+                     CTF WEEKEND - DECEMBER 2025
+                         TINFOIL HATS TEAM
+================================================================================
+
+Liebe Studierende,
+
+This weekend (December 6-7, 2025) we participate in THREE CTF competitions!
+Meeting point: Netzwerklabor (B.1.24), Saturday 14:00
+
+IMPORTANT: Document all solutions as Challenge Writeups in the HackMD links!
+
+
+================================================================================
+                         COMPETITION DETAILS
+================================================================================
+
+------------------------------------------------------------------------------
+1. NULL CTF 2025
+------------------------------------------------------------------------------
+   Schedule:    Fri, 05 Dec 2025, 15:00 UTC - Sun, 07 Dec 2025, 15:00 UTC
+   Duration:    48 hours (Jeopardy-style)
+
+   CREDENTIALS:
+   User:        Tinfoil
+   Team Name:   Tinfoil Hats
+   Email:       itsec-ctf@fh-campuswien.ac.at
+   Password:    ?a=voi)sichares(passwort/fian&NullCTF%
+
+   WRITEUP LINK: https://its.hcw.ac.at/hackmd/uEmy-yQUQVyqlJPzI5IiAA#
+
+   Categories:  Web, Pwn, Crypto, Reverse Engineering, Misc, Forensics
+   Organizer:   Team > r0/dev/null (First Edition)
+   Sponsors:    CyberEdu, Bitdefender, Hivehack
+   Infra:       goo.gle/ctfsponsorship
+
+
+------------------------------------------------------------------------------
+2. P3RF3CTR00T CTF 2025
+------------------------------------------------------------------------------
+   Schedule:    Fri, 05 Dec 2025, 15:00 UTC - Sun, 07 Dec 2025, 15:00 UTC
+   Duration:    48 hours
+
+   CREDENTIALS:
+   User:        Tinfoil
+   Team Name:   Tinfoil Hats
+   Email:       itsec-ctf@fh-campuswien.ac.at
+   Password:    ?a=voi)sichares(passwort/fian&P3f3ctr00tCTF%
+
+   WRITEUP LINK: https://its.hcw.ac.at/hackmd/PGOvh0yZShOjLYfM9Uer-Q#
+
+
+------------------------------------------------------------------------------
+3. WANNAGAME CHAMPIONSHIP 2025 - VIETNAM
+------------------------------------------------------------------------------
+   Schedule:    Sat, 06 Dec 2025, 01:00 UTC - Mon, 08 Dec 2025, 01:00 UTC
+   Duration:    48 hours
+   Rating:      29.00 weight
+
+   CREDENTIALS:
+   User:        tinfoil
+   Team Name:   Tinfoil Hats
+   Email:       itsec-ctf@fh-campuswien.ac.at
+   Password:    ???AAvoisichares4
+
+   WRITEUP LINK: https://its.hcw.ac.at/hackmd/jCboDgiwTh-01xJV4xdpOg#
+
+   FLAG FORMAT: W1{[\x20-\x7e]+}  (printable ASCII between braces)
+
+
+================================================================================
+                         INSTRUCTIONS FOR PARTICIPANTS
+================================================================================
+
+1. DOCUMENTATION IS MANDATORY
+   - Document EVERY solved challenge in the corresponding HackMD
+   - Include: challenge name, category, points, solution steps, flag
+   - Add code snippets and screenshots where helpful
+
+2. WRITEUP FORMAT
+   Use the following template for each challenge:
+
+   ## [Category] Challenge Name - XXX pts
+
+   ### Description
+   <copy challenge description>
+
+   ### Solution
+   <step by step solution>
+
+   ### Flag
+   `FLAG{...}`
+
+   ### Code/Tools Used
+   ```python
+   # your exploit code here
+   ```
+
+3. COORDINATION
+   - Work collaboratively on complex challenges
+   - Announce when you start working on a challenge
+   - Share partial progress in the writeup
+
+4. TOOLS AVAILABLE
+   - Use the CTF Helper: python src/ctf_helper.py
+   - SageMath for crypto: sage_check command
+   - Distributed cracker for heavy lifting
+
+5. PRESENTATIONS
+   - Volunteers welcome to present solutions from previous CTFs
+   - Share knowledge and techniques
+
+
+================================================================================
+                              CONTACT
+================================================================================
+
+Organizers: Ines + Nikyar
+Email:      itsec-ctf@fh-campuswien.ac.at
+Location:   FH Campus Wien, Netzwerklabor B.1.24
+
+
+Wir freuen uns wenn Ihr kommt!
+Liebe Gruesse,
+Ines + Nikyar
+
+================================================================================

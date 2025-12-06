@@ -1,0 +1,36 @@
+# Distributed CTF Cracker Requirements
+# Core networking
+aiohttp>=3.9.0
+asyncio>=3.4.3
+websockets>=12.0
+zmq>=0.0.0
+pyzmq>=25.1.0
+
+# Cryptography
+cryptography>=41.0.0
+pycryptodome>=3.20.0
+gmpy2>=2.1.5
+
+# Math and computation
+numpy>=1.26.0
+sympy>=1.12
+
+# CLI and UI
+click>=8.1.7
+rich>=13.7.0
+tqdm>=4.66.0
+
+# Configuration
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+
+# Serialization
+msgpack>=1.0.7
+cloudpickle>=3.0.0
+
+# System monitoring
+psutil>=5.9.0
+
+# SSH for deployment
+paramiko>=3.4.0
+fabric>=3.2.0
